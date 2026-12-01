@@ -35,6 +35,7 @@ datos confiables y rendimiento sobre SQL Server.
 
 | Proyecto | Descripción |
 |---|---|
+| **[Cartera Analytics · Demo](https://github.com/Freimyreyes/cartera-analytics-demo)** ⭐ | Código abierto: dashboard de calidad de cartera (índice de mora, PAR30, aging por tramos) en ASP.NET Core / .NET 10, con pruebas y CI. |
 | **Buro Analytics** | Buró de crédito interno para cooperativas: expedientes, score de socios, cobros, acuerdos de pago, alertas de mora y dictamen asistido por IA. |
 | **Talent Analytics** | Analítica de talento humano y desempeño. |
 | **Api Analytics** | Monitoreo y análisis de APIs. |
