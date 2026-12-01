@@ -49,3 +49,4 @@ datos confiables y rendimiento sobre SQL Server.
 ### 📫 Contacto
 
 - ✉️ [freyes@frdigitalsolutions.com](mailto:freyes@frdigitalsolutions.com)
+- 💼 [LinkedIn](https://www.linkedin.com/in/freimy-reyes-pichardo-5b7281149/)
